@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsDomicilia" targetNamespace="http://tempuri.org/dsDomicilia.xsd" xmlns:mstns="http://tempuri.org/dsDomicilia.xsd" xmlns="http://tempuri.org/dsDomicilia.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsDomicilia" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="dsDomicilia" msprop:Generator_DataSetName="dsDomicilia">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dtRegistro" msprop:Generator_UserTableName="dtRegistro" msprop:Generator_RowDeletedName="dtRegistroRowDeleted" msprop:Generator_TableClassName="dtRegistroDataTable" msprop:Generator_RowChangedName="dtRegistroRowChanged" msprop:Generator_RowClassName="dtRegistroRow" msprop:Generator_RowChangingName="dtRegistroRowChanging" msprop:Generator_RowEvArgName="dtRegistroRowChangeEvent" msprop:Generator_RowEvHandlerName="dtRegistroRowChangeEventHandler" msprop:Generator_TablePropName="dtRegistro" msprop:Generator_TableVarName="tabledtRegistro" msprop:Generator_RowDeletingName="dtRegistroRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VALOR" msprop:Generator_UserColumnName="VALOR" msprop:Generator_ColumnPropNameInRow="VALOR" msprop:Generator_ColumnVarNameInTable="columnVALOR" msprop:Generator_ColumnPropNameInTable="VALORColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
